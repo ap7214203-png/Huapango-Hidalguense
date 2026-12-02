@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huapango Hidalguense</title>
+
+<style>
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 25px;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    color: #ff1493;
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    text-transform: uppercase;
+}
+
+h2 {
+    border-bottom: 2px solid #ff1493;
+    padding-bottom: 10px;
+}
+
+p {
+    text-align: justify;
+}
+
+.portada {
+    text-align: center;
+    padding: 25px;
+    border: 3px dashed #ff1493;
+    border-radius: 15px;
+}
+
+.adorno {
+    color: #ff1493;
+    font-size: 25px;
+    text-align: center;
+}
+
+.rosa {
+    color: #ff69b4;
+}
+
+img {
+    max-width: 100%;
+    width: 450px;
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #ff1493;
+    border-radius: 12px;
+}
+
+section {
+    margin: 45px 0;
+}
+
+li {
+    margin: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #171717;
+}
+
+th {
+    background-color: #c71585;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #ff69b4;
+    padding: 12px;
+    vertical-align: top;
+}
+
+a {
+    color: #ff69b4;
+}
+
+iframe {
+    display: block;
+    width: 560px;
+    max-width: 100%;
+    margin: 20px auto;
+    border: 3px solid #ff1493;
+    border-radius: 10px;
+}
+
+.vestuario img {
+    width: 90%;
+}
+
+footer {
+    text-align: center;
+    border-top: 3px dashed #ff1493;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    td, th {
+        padding: 7px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<header class="portada">
+
+    <div class="adorno">✿ ✿ ✿ ✿</div>
+
+    <h1>Huapango Hidalguense</h1>
+
+    <h3>Tradición, Tarima y Corazón Huasteco</h3>
+
+    <!-- IMAGEN 1: PAREJA BAILANDO -->
+    <img src="PEGA_AQUI_EL_ENLACE_DE_LA_IMAGEN_1"
+    alt="Pareja bailando huapango hidalguense">
+
+    <p>
+        El huapango hidalguense es una de las expresiones
+        musicales y dancísticas más representativas de México.
+        Más que un género folclórico, es un punto de encuentro
+        entre la poesía cantada, la ejecución de los instrumentos
+        de cuerda y el diálogo rítmico de los pies sobre la madera,
+        elementos que mantienen viva la identidad de las regiones
+        huastecas de Hidalgo.
+    </p>
+
+    <div class="adorno">🌺 🌺 🌺</div>
+
+</header>
+
+<hr color="#ff1493">
+
+<!-- ORIGEN -->
+<section>
+
+    <h2>Origen del Huapango</h2>
+
+    <p>
+        El huapango hidalguense tiene su origen en el encuentro
+        cultural entre el fandango español del siglo XIX y las
+        tradiciones indígenas y mestizas de la región,
+        consolidándose en el son huasteco.
+    </p>
+
+    <h3>Significado del Huapango</h3>
+
+    <p>
+        El término huapango deriva del vocablo náhuatl
+        <b class="rosa">cuauhpanco</b>, que significa
+        "sobre el tablado" o "sobre la tarima". Esto destaca
+        la importancia de la tarima de madera, que funciona
+        como escenario y como instrumento de percusión
+        para los bailadores.
+    </p>
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- REGIONES -->
+<section>
+
+    <h2>Regiones Huapangueras de Hidalgo</h2>
+
+    <p>
+        El huapango forma parte de la identidad cultural
+        de diferentes regiones de Hidalgo. Cada zona
+        conserva características particulares en su música,
+        baile y tradiciones.
+    </p>
+
+    <!-- IMAGEN 2: MAPA DE HIDALGO -->
+    <img src="PEGA_AQUI_EL_ENLACE_DE_LA_IMAGEN_2"
+    alt="Mapa de las regiones de Hidalgo">
+
+    <h3>Principales regiones</h3>
+
+    <ul>
+        <li>
+            <b class="rosa">Huasteca Hidalguense:</b>
+            Huejutla, Atlapexco, Jaltocán, Huautla
+            y San Felipe Orizatlán.
+        </li>
+
+        <li>
+            <b class="rosa">Sierra Gorda:</b>
+            Jacala, Zimapán, Pacula y Pisaflores.
+        </li>
+
+        <li>
+            <b class="rosa">Sierra Alta y Baja:</b>
+            Molango, Zacualtipán y Metztitlán.
+        </li>
+
+        <li>
+            <b class="rosa">Sierra Otomí-Tepehua:</b>
+            Tenango de Doria, San Bartolo Tutotepec
+            y Huehuetla.
+        </li>
+    </ul>
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- MUSICA -->
+<section>
+
+    <h2>La Música</h2>
+
+    <p>
+        En el son huasteco tradicional, la música es
+        interpretada por un trío huasteco integrado
+        por tres músicos que utilizan instrumentos
+        de cuerda.
+    </p>
+
+    <h3>Instrumentos musicales</h3>
+
+    <ul>
+        <li>
+            <b class="rosa">Violín:</b>
+            lleva la melodía principal y aporta sonidos
+            agudos y alegres.
+        </li>
+
+        <li>
+            <b class="rosa">Quinta huapanguera:</b>
+            proporciona los sonidos graves y la base
+            rítmica de la música.
+        </li>
+
+        <li>
+            <b class="rosa">Jarana huasteca:</b>
+            acompaña con acordes y un ritmo constante.
+        </li>
+    </ul>
+
+    <!-- IMAGEN 3: TRIO HUASTECO -->
+    <img src="PEGA_AQUI_EL_ENLACE_DE_LA_IMAGEN_3"
+    alt="Trío huasteco con sus instrumentos">
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- BAILE -->
+<section>
+
+    <h2>El Baile del Huapango Hidalguense</h2>
+
+    <!-- SE UTILIZA NUEVAMENTE LA IMAGEN 1 -->
+    <img src="PEGA_AQUI_EL_ENLACE_DE_LA_IMAGEN_1"
+    alt="Pareja ejecutando el baile del huapango">
+
+    <p>
+        El baile del huapango hidalguense es un cortejo
+        respetuoso pero coqueto sobre la tarima.
+        Se caracteriza por mantener el torso erguido
+        y elegante mientras los pies ejecutan secuencias
+        rápidas, precisas y contundentes al ritmo
+        de la música.
+    </p>
+
+    <h3>Tipos de zapateados</h3>
+
+    <table>
+        <tr>
+            <th>Zapateado</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Remates</b></td>
+            <td>
+                Golpes fuertes y definidos con los que
+                se cierran las frases musicales o los versos.
+            </td>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Carretillas</b></td>
+            <td>
+                Secuencia rápida y continua de golpes
+                alternados con ambos pies que sostiene
+                el pulso rítmico sobre la madera.
+            </td>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Punta atrás</b></td>
+            <td>
+                Desplazamiento y toque preciso con la punta
+                del pie hacia atrás, dando estilo y ligereza
+                al movimiento.
+            </td>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Redobles</b></td>
+            <td>
+                Golpes dobles o triples consecutivos
+                que imprimen fuerza, velocidad y virtuosismo.
+            </td>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Ojeado</b></td>
+            <td>
+                Paso marcado que acompaña el giro,
+                la mirada y el coqueteo con la pareja.
+            </td>
+        </tr>
+
+        <tr>
+            <td><b class="rosa">Zapateado de tres</b></td>
+            <td>
+                Secuencia rítmica en la que se realizan
+                tres golpes de zapateado consecutivos,
+                siguiendo el compás de la música.
+            </td>
+        </tr>
+    </table>
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- VESTUARIO -->
+<section>
+
+    <h2>Vestuario Tradicional Hidalguense</h2>
+
+    <p>
+        La indumentaria tradicional refleja el trabajo
+        artesanal, la identidad campesina y la riqueza
+        cultural de las comunidades de Hidalgo.
+    </p>
+
+    <table class="vestuario">
+
+        <tr>
+            <th>Vestuario femenino</th>
+            <th>Vestuario masculino</th>
+        </tr>
+
+        <tr>
+            <td>
+                <!-- FALTA AGREGAR FOTO DE VESTUARIO FEMENINO -->
+                <img src="PEGA_AQUI_ENLACE_VESTUARIO_FEMENINO"
+                alt="Vestuario femenino tradicional">
+            </td>
+
+            <td>
+                <!-- FALTA AGREGAR FOTO DE VESTUARIO MASCULINO -->
+                <img src="PEGA_AQUI_ENLACE_VESTUARIO_MASCULINO"
+                alt="Vestuario masculino tradicional">
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <b class="rosa">Blusa:</b>
+                Blanca, confeccionada con bordados
+                de colores vibrantes.
+
+                <br><br>
+
+                <b class="rosa">Bordados:</b>
+                Inspirados en la naturaleza, las flores,
+                las aves y la fauna de la región.
+
+                <br><br>
+
+                <b class="rosa">Falda:</b>
+                Amplia, elaborada en popelina o satín,
+                con detalles de encaje.
+
+                <br><br>
+
+                <b class="rosa">Peinado y calzado:</b>
+                Trenzas adornadas con listones de colores
+                y zapatos de danza.
+            </td>
+
+            <td>
+                <b class="rosa">Camisa:</b>
+                Blanca o guayabera de manta.
+
+                <br><br>
+
+                <b class="rosa">Pantalón:</b>
+                De vestir en color negro.
+
+                <br><br>
+
+                <b class="rosa">Sombrero:</b>
+                De palma, tradicional de la región.
+
+                <br><br>
+
+                <b class="rosa">Paliacate:</b>
+                Se lleva alrededor del cuello como accesorio.
+
+                <br><br>
+
+                <b class="rosa">Morral:</b>
+                Morral tradicional cruzado al hombro,
+                utilizado para llevar objetos personales.
+
+                <br><br>
+
+                <b class="rosa">Calzado:</b>
+                Botines negros de danza.
+            </td>
+        </tr>
+
+    </table>
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- VIDEOS -->
+<section>
+
+    <h2>Videos del Huapango Hidalguense</h2>
+
+    <p>
+        A continuación, se presentan algunos videos
+        para apreciar la música, el zapateado,
+        la vestimenta y la belleza del huapango
+        hidalguense.
+    </p>
+
+    <h3>Video 1</h3>
+
+    <iframe width="560" height="315"
+    src="https://www.youtube.com/embed/CIxr6U1MbMM"
+    title="Huapango Hidalguense 1"
+    allowfullscreen>
+    </iframe>
+
+    <h3>Video 2</h3>
+
+    <iframe width="560" height="315"
+    src="https://www.youtube.com/embed/gF_9p1lYh5o"
+    title="Huapango Hidalguense 2"
+    allowfullscreen>
+    </iframe>
+
+    <h3>Video 3</h3>
+
+    <iframe width="560" height="315"
+    src="https://www.youtube.com/embed/L_QM_H5CRlY"
+    title="Huapango Hidalguense 3"
+    allowfullscreen>
+    </iframe>
+
+    <p>
+        También puedes visitar
+        <a href="https://www.youtube.com/results?search_query=huapango+hidalguense"
+        target="_blank">
+        YouTube para conocer más sobre el Huapango Hidalguense.
+        </a>
+    </p>
+
+</section>
+
+<hr color="#ff1493">
+
+<!-- PIE DE PAGINA -->
+<footer>
+
+    <div class="adorno"> 🌸 </div>
+
+    <h2>¡Que viva el Huapango Hidalguense!</h2>
+
+    <p>
+        El huapango hidalguense es mucho más que un baile:
+        es una expresión de identidad, historia y orgullo
+        cultural. A través de su música, sus instrumentos,
+        sus zapateados y sus vestimentas, las comunidades
+        mantienen vivas sus tradiciones y transmiten
+        su riqueza cultural a las nuevas generaciones.
+    </p>
+
+    <div class="adorno">✿ ✿ ✿ ✿</div>
+
+    <p>
+        <b>Elaborado por:</b>
+        Ana Belén Pérez Barrera
+    </p>
+
+</footer>
+
+</body>
+</html>
